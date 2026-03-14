@@ -1,0 +1,13 @@
+class hesap_makinesi:
+    def __init__(self,sayi1,sayi2):
+        self.sayi1=sayi1
+        self.sayi2=sayi2
+        self.memory=[]
+    def topla(self):
+        sonuc=self.sayi1+self.sayi2
+        self.memory.append(sonuc)
+        print(sonuc)
+    def carp(self):
+        sonuc = self.sayi1 * self.sayi2
+        self.memory.append(sonuc)
+        print(sonuc)
